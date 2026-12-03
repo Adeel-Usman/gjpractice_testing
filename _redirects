@@ -1,0 +1,7 @@
+# Cloudflare Pages Redirect & Access Control Rules
+# Blocks direct HTTP access to internal documentation, configuration templates, and internal files
+/.env*              / 404
+/.git*              / 404
+/WAT_Words.docx     / 404
+/config.example.js  / 404
+/README.md          / 404

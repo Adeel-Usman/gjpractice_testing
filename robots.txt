@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Directives for AI Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://gjpractice.com/sitemap.xml
+Host: gjpractice.com

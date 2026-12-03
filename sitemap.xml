@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Primary Domain Homepage -->
+  <url>
+    <loc>https://gjpractice.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gjpractice.com/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gjpractice.com/" />
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <!-- About Page -->
+  <url>
+    <loc>https://gjpractice.com/?page=about</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Contact & Data Deletion Page -->
+  <url>
+    <loc>https://gjpractice.com/?page=contact</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Terms of Service Page -->
+  <url>
+    <loc>https://gjpractice.com/?page=terms</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Legacy Cloudflare Pages Deployment (Retained as alternate alias) -->
+  <url>
+    <loc>https://gjpractice.pages.dev/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
